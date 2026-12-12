@@ -236,6 +236,7 @@
 
 ## Java 
 
+- [opanel-mc/opanel](https://github.com/opanel-mc/opanel) - A Minecraft server management panel for Paper / Folia / Leaves / Fabric / Forge / NeoForge / Pumpkin servers
 - [kksimp/Mac.apk](https://github.com/kksimp/Mac.apk) - Mac.apk: Run Android apps natively on Apple Silicon Macs
 - [DetachHead/rebased](https://github.com/DetachHead/rebased) - A git client based on the IntelliJ platform
 - [jarvis2f/telegram-files](https://github.com/jarvis2f/telegram-files) - A self-hosted Telegram file downloader for continuous, stable, and unattended downloads.
