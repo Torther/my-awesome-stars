@@ -616,7 +616,7 @@
 - [szabodanika/microbin](https://github.com/szabodanika/microbin) - A secure, configurable file-sharing and URL shortening web app written in Rust.
 - [ratatui/ratatui](https://github.com/ratatui/ratatui) - A Rust crate for cooking up terminal user interfaces (TUIs) 👨‍🍳🐀 https://ratatui.rs
 - [theopfr/somo](https://github.com/theopfr/somo) - A human-friendly alternative to netstat for socket and port monitoring on Linux and macOS.
-- [Ray-D-Song/lexe](https://github.com/Ray-D-Song/lexe) - Node.js-compatible runtime built on QuickJS.
+- [Ray-D-Song/lexe](https://github.com/Ray-D-Song/lexe) - Node.js-compatible runtime built on Rust and QuickJS.
 - [sigoden/dufs](https://github.com/sigoden/dufs) - A file server that supports static serving, uploading, searching, accessing control, webdav...
 - [google/magika](https://github.com/google/magika) - Fast and accurate AI powered file content types detection
 - [mtkennerly/ludusavi](https://github.com/mtkennerly/ludusavi) - Backup tool for PC game saves
